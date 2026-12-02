@@ -34,7 +34,10 @@ studies — studied performances from the Owner's own favourites,
 extracted for the scene grammar they carry. [`CURRICULUM.md`](CURRICULUM.md)
 keeps the three shelves legible.
 
-## Start here — the course
+<div align="center">
+
+<details>
+<summary><strong>Start here — the course</strong></summary>
 
 The shelves are the library; [`SYLLABUS.md`](SYLLABUS.md) is the
 course over it. The 50 admitted plans are sequenced into eight
@@ -57,7 +60,10 @@ Lesson 1.1.
 
 <img src="assets/divider.svg" width="100%" height="6" alt="">
 
-## The method
+</details>
+
+<details>
+<summary><strong>The method</strong></summary>
 
 One protocol governs every plan — [`protocol/STUDY-PROTOCOL.md`](protocol/STUDY-PROTOCOL.md):
 
@@ -71,7 +77,10 @@ New plans start from [`plans/TEMPLATE.md`](plans/TEMPLATE.md). Finished
 study runs land in [`results/`](results/) — a plan without a results
 directory has not been run yet.
 
-## The cast
+</details>
+
+<details>
+<summary><strong>The cast</strong></summary>
 
 The header is the studio's cast end-sheet — the women of the games
 this programme serves, in their end-state register. Night School
@@ -83,7 +92,10 @@ never floats free of the work.
 
 <img src="assets/divider.svg" width="100%" height="6" alt="">
 
-## Curriculum
+</details>
+
+<details>
+<summary><strong>Curriculum</strong></summary>
 
 Full table with execution order: [`CURRICULUM.md`](CURRICULUM.md).
 
@@ -181,7 +193,10 @@ behind this shelf and its exclusions are not named here):
 
 <img src="assets/sparkles.svg" width="100%" height="28" alt="">
 
-## House style — Daddy Style
+</details>
+
+<details>
+<summary><strong>House style — Daddy Style</strong></summary>
 
 The plans produce candidate techniques. **[Daddy Style](guides/)** is
 the house style those techniques are rebuilt under: safety-first,
@@ -192,7 +207,10 @@ Aseprite, written for adult game production.
 as studied-not-adopted — they rebrand the estate Tiger Style
 guides, which remain the guides of record. See `guides/README.md`.)*
 
-## Standing rules
+</details>
+
+<details>
+<summary><strong>Standing rules</strong></summary>
 
 - **Reference only.** No source media, frames, meshes, motion, or text
   from studied material enters shipped work — or this repo.
@@ -208,3 +226,7 @@ guides, which remain the guides of record. See `guides/README.md`.)*
 ---
 
 <p align="center"><i>Night School — a Nice Thoughts Ranch study programme. Est. 2026.</i></p>
+
+</details>
+
+</div>
