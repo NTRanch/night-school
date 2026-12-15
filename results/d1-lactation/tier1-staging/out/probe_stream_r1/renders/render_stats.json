@@ -1,0 +1,26 @@
+[
+  {
+    "camera": "full",
+    "frame": 18,
+    "mesh_verts": 10632,
+    "render_seconds": 0.64
+  },
+  {
+    "camera": "full",
+    "frame": 24,
+    "mesh_verts": 15110,
+    "render_seconds": 0.24
+  },
+  {
+    "camera": "bust",
+    "frame": 18,
+    "mesh_verts": 10632,
+    "render_seconds": 0.18
+  },
+  {
+    "camera": "bust",
+    "frame": 24,
+    "mesh_verts": 15110,
+    "render_seconds": 0.17
+  }
+]

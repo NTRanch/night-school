@@ -5,7 +5,19 @@ to a named artifact in this run dir (`records/gate-table.json` is the
 machine summary; per-clip `run_record.json` / `measurements.json` /
 `pixelhash*.txt` / `meshhash.txt` / `*.abc` + `abc_probe.log` are the
 primary records). Primo staging (Tier-1 caches + baked blends) remains
-at `~/.local/share/pax/nslac/` — the Plan 06 two-tier working record.
+at ~~`~/.local/share/pax/nslac/`~~ — the Plan 06 two-tier working record.
+**Amendment (2026-12-14, hero-review rule 13):** the struck path is
+dead. The staging tree had been relocated to the primo seat
+`/home/phaedrus/.work/seats/nslac`; under the Owner's 2026-12-14
+ruling, its sole-copy record layer — 60 small record files
+(192,046 B) + 27 render PNGs (21,312,708 B), 87 files total — is
+folded into this repo at `results/d1-lactation/tier1-staging/`
+(seat-relative paths preserved, sha256-verified 87/87). The Tier-1
+caches + baked blends themselves were not folded: they are
+re-derivable from the banked inputs and mesh hashes (deeper look:
+hatch `~/workspace/nslac-deeper-look-20261214/RECORD.md`), and the
+seat was removed after the fold. Record of the act: hatch
+`~/workspace/nslac-removal-20261214/RECORD.md`.
 
 CASTING (resolved): the Owner ruling names Alma as the
 lactation demonstrator lead (D-1055, 2026-11-07; SIX-GIRL-

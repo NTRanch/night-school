@@ -1,0 +1,38 @@
+[
+  {
+    "camera": "full",
+    "frame": 12,
+    "mesh_verts": 5376,
+    "render_seconds": 0.6
+  },
+  {
+    "camera": "full",
+    "frame": 18,
+    "mesh_verts": 13800,
+    "render_seconds": 0.2
+  },
+  {
+    "camera": "full",
+    "frame": 24,
+    "mesh_verts": 20294,
+    "render_seconds": 0.17
+  },
+  {
+    "camera": "bust",
+    "frame": 12,
+    "mesh_verts": 5376,
+    "render_seconds": 0.14
+  },
+  {
+    "camera": "bust",
+    "frame": 18,
+    "mesh_verts": 13800,
+    "render_seconds": 0.15
+  },
+  {
+    "camera": "bust",
+    "frame": 24,
+    "mesh_verts": 20294,
+    "render_seconds": 0.16
+  }
+]

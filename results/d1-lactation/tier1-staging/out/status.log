@@ -1,0 +1,283 @@
+CLIP alma_m100_drip START 09:52:47
+CLIP alma_m100_drip simA rc=0 09:58:43
+CLIP alma_m100_drip measA rc=0
+CLIP alma_m100_drip simB rc=0 10:04:40
+CLIP alma_m100_drip measB rc=0
+CLIP alma_m100_drip renders rc=0
+CLIP alma_m100_drip DONE 10:04:55
+CLIP alma_m100_stream START 10:04:55
+CLIP alma_m100_stream simA rc=0 10:10:59
+CLIP alma_m100_stream measA rc=0
+CLIP alma_m100_stream simB rc=0 10:17:01
+CLIP alma_m100_stream measB rc=0
+CLIP alma_m100_stream renders rc=0
+CLIP alma_m100_stream DONE 10:17:18
+CLIP alma_m100_spray START 10:17:18
+CLIP alma_m100_spray simA rc=0 10:23:36
+CLIP alma_m100_spray measA rc=0
+CLIP alma_m100_spray simB rc=0 10:29:52
+CLIP alma_m100_spray measB rc=0
+CLIP alma_m100_spray renders rc=0
+CLIP alma_m100_spray DONE 10:30:07
+CLIP alma_m150_stream START 10:30:07
+CLIP alma_m150_stream simA rc=0 10:35:36
+CLIP alma_m150_stream measA rc=0
+CLIP alma_m150_stream simB rc=0 10:41:04
+CLIP alma_m150_stream measB rc=0
+CLIP alma_m150_stream renders rc=0
+CLIP alma_m150_stream DONE 10:41:20
+CLIP prima_m100_stream START 10:41:20
+CLIP prima_m100_stream simA rc=0 10:47:34
+CLIP prima_m100_stream measA rc=0
+CLIP prima_m100_stream simB rc=0 10:53:50
+CLIP prima_m100_stream measB rc=0
+CLIP prima_m100_stream renders rc=0
+CLIP prima_m100_stream DONE 10:54:07
+CLIP prima_m100_drip START 10:54:07
+CLIP prima_m100_drip simA rc=0 10:59:21
+CLIP prima_m100_drip measA rc=0
+CLIP prima_m100_drip simB rc=0 11:04:37
+CLIP prima_m100_drip measB rc=0
+CLIP prima_m100_drip renders rc=0
+CLIP prima_m100_drip DONE 11:04:54
+CLIP prima_m150_stream START 11:04:54
+CLIP prima_m150_stream simA rc=0 11:10:29
+CLIP prima_m150_stream measA rc=0
+CLIP prima_m150_stream simB rc=0 11:16:06
+CLIP prima_m150_stream measB rc=0
+CLIP prima_m150_stream renders rc=0
+CLIP prima_m150_stream DONE 11:16:21
+SENS lo START 11:16:21
+SENS lo DONE 11:21:21
+SENS hi START 11:21:21
+SENS hi DONE 11:26:24
+APPL yui START 11:26:24
+APPL yui DONE 11:31:06
+APPL sloane START 11:31:06
+APPL sloane DONE 11:36:16
+APPL lux START 11:36:16
+APPL lux DONE 11:40:41
+APPL piper START 11:40:41
+APPL piper DONE 11:45:42
+ALL DONE 11:45:42
+FIX alma_m100_drip done 11:46:13
+FIX alma_m100_stream done 11:46:22
+FIX alma_m100_spray done 11:46:31
+FIX alma_m150_stream done 11:46:41
+FIX prima_m100_stream done 11:46:50
+FIX prima_m100_drip done 11:46:59
+FIX prima_m150_stream done 11:47:08
+SRC sloane done
+SRC lux done
+SRC piper done
+FIXUP ALL DONE 11:47:13
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-26 14:00:03)
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_rename_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_retarget" registration error: 'orientation' EnumProperty could not register (see previous error)
+00:01.213  blend            | Read blend: "/home/phaedrus/.local/share/pax/nslac/out/clips/alma_m100_drip_A/alma_m100_drip_A_baked.blend"
+00:01.727  render           | Saved: 'out/clips/alma_m100_drip_A/closeups2/close_frame_0012.png'
+00:01.908  render           | Saved: 'out/clips/alma_m100_drip_A/closeups2/close_frame_0024.png'
+00:02.068  render           | Saved: 'out/clips/alma_m100_drip_A/closeups2/close_frame_0036.png'
+Loading MHX RTS v 5.2.0
+MHX RTS loaded
+Loading BVH Retargeter
+BVH Retargeter loaded
+DAZ loaded
+Register DAZ Importer
+Loading MHX Tools
+Register MHX Tools
+Loading Rigify Tools
+Register Rigify Tools
+Loading Hair Tools
+Register Hair Tools
+Loading Visibility Tools
+Register Visibility Tools
+Loading Export Tools
+Register Export Tools
+Settings directory: /home/phaedrus/DAZ Importer
+File does not exist:
+"/home/phaedrus/DAZ Importer/import_daz_settings.json"
+File does not exist:
+"/home/phaedrus/import-daz-settings-28x.json"
+init
+init
+NSLAC CLOSE {'frame': 12, 'render_seconds': 0.5}
+NSLAC CLOSE {'frame': 24, 'render_seconds': 0.17}
+NSLAC CLOSE {'frame': 36, 'render_seconds': 0.17}
+NSLAC CLOSE DONE
+
+Blender quit
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-26 14:00:03)
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_rename_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_retarget" registration error: 'orientation' EnumProperty could not register (see previous error)
+00:00.816  blend            | Read blend: "/home/phaedrus/.local/share/pax/nslac/out/clips/alma_m100_stream_A/alma_m100_stream_A_baked.blend"
+00:01.343  render           | Saved: 'out/clips/alma_m100_stream_A/closeups2/close_frame_0014.png'
+00:01.527  render           | Saved: 'out/clips/alma_m100_stream_A/closeups2/close_frame_0020.png'
+Loading MHX RTS v 5.2.0
+MHX RTS loaded
+Loading BVH Retargeter
+BVH Retargeter loaded
+DAZ loaded
+Register DAZ Importer
+Loading MHX Tools
+Register MHX Tools
+Loading Rigify Tools
+Register Rigify Tools
+Loading Hair Tools
+Register Hair Tools
+Loading Visibility Tools
+Register Visibility Tools
+Loading Export Tools
+Register Export Tools
+Settings directory: /home/phaedrus/DAZ Importer
+File does not exist:
+"/home/phaedrus/DAZ Importer/import_daz_settings.json"
+File does not exist:
+"/home/phaedrus/import-daz-settings-28x.json"
+init
+init
+NSLAC CLOSE {'frame': 14, 'render_seconds': 0.51}
+NSLAC CLOSE {'frame': 20, 'render_seconds': 0.18}
+NSLAC CLOSE DONE
+
+Blender quit
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-26 14:00:03)
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_rename_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_retarget" registration error: 'orientation' EnumProperty could not register (see previous error)
+00:00.608  blend            | Read blend: "/home/phaedrus/.local/share/pax/nslac/out/clips/alma_m100_spray_A/alma_m100_spray_A_baked.blend"
+00:01.118  render           | Saved: 'out/clips/alma_m100_spray_A/closeups2/close_frame_0014.png'
+00:01.306  render           | Saved: 'out/clips/alma_m100_spray_A/closeups2/close_frame_0020.png'
+Loading MHX RTS v 5.2.0
+MHX RTS loaded
+Loading BVH Retargeter
+BVH Retargeter loaded
+DAZ loaded
+Register DAZ Importer
+Loading MHX Tools
+Register MHX Tools
+Loading Rigify Tools
+Register Rigify Tools
+Loading Hair Tools
+Register Hair Tools
+Loading Visibility Tools
+Register Visibility Tools
+Loading Export Tools
+Register Export Tools
+Settings directory: /home/phaedrus/DAZ Importer
+File does not exist:
+"/home/phaedrus/DAZ Importer/import_daz_settings.json"
+File does not exist:
+"/home/phaedrus/import-daz-settings-28x.json"
+init
+init
+NSLAC CLOSE {'frame': 14, 'render_seconds': 0.5}
+NSLAC CLOSE {'frame': 20, 'render_seconds': 0.18}
+NSLAC CLOSE DONE
+
+Blender quit
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-26 14:00:03)
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_rename_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_retarget" registration error: 'orientation' EnumProperty could not register (see previous error)
+00:00.591  blend            | Read blend: "/home/phaedrus/.local/share/pax/nslac/out/clips/alma_m150_stream_A/alma_m150_stream_A_baked.blend"
+00:01.084  render           | Saved: 'out/clips/alma_m150_stream_A/closeups2/close_frame_0014.png'
+Loading MHX RTS v 5.2.0
+MHX RTS loaded
+Loading BVH Retargeter
+BVH Retargeter loaded
+DAZ loaded
+Register DAZ Importer
+Loading MHX Tools
+Register MHX Tools
+Loading Rigify Tools
+Register Rigify Tools
+Loading Hair Tools
+Register Hair Tools
+Loading Visibility Tools
+Register Visibility Tools
+Loading Export Tools
+Register Export Tools
+Settings directory: /home/phaedrus/DAZ Importer
+File does not exist:
+"/home/phaedrus/DAZ Importer/import_daz_settings.json"
+File does not exist:
+"/home/phaedrus/import-daz-settings-28x.json"
+init
+init
+NSLAC CLOSE {'frame': 14, 'render_seconds': 0.48}
+NSLAC CLOSE DONE
+
+Blender quit
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-26 14:00:03)
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+[ALSOFT] (EE)   Unexpected positions choice: type=1, count=3
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_rename_bvh" registration error: 'orientation' EnumProperty could not register (see previous error)
+ValueError: EnumProperty(...): expected 'items' function to take 2 arguments, not 1
+ValueError: bpy_struct "MCP_OT_load_and_retarget" registration error: 'orientation' EnumProperty could not register (see previous error)
+00:00.958  blend            | Read blend: "/home/phaedrus/.local/share/pax/nslac/out/clips/prima_m100_drip_A/prima_m100_drip_A_baked.blend"
+00:01.460  render           | Saved: 'out/clips/prima_m100_drip_A/closeups2/close_frame_0024.png'
+Loading MHX RTS v 5.2.0
+MHX RTS loaded
+Loading BVH Retargeter
+BVH Retargeter loaded
+DAZ loaded
+Register DAZ Importer
+Loading MHX Tools
+Register MHX Tools
+Loading Rigify Tools
+Register Rigify Tools
+Loading Hair Tools
+Register Hair Tools
+Loading Visibility Tools
+Register Visibility Tools
+Loading Export Tools
+Register Export Tools
+Settings directory: /home/phaedrus/DAZ Importer
+File does not exist:
+"/home/phaedrus/DAZ Importer/import_daz_settings.json"
+File does not exist:
+"/home/phaedrus/import-daz-settings-28x.json"
+init
+init
+NSLAC CLOSE {'frame': 24, 'render_seconds': 0.49}
+NSLAC CLOSE DONE
+
+Blender quit
+CLOSE2 DONE 11:55:32
+CLOSE3 DONE 11:57:10
