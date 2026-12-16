@@ -4,7 +4,7 @@ Home: /mnt/bulk2/re-homes/battle-maidens
 
 # Battle_Maidens
 
-§3: UNDETERMINED (W-B21 annex [S3] B1.9).
+§3: CLEARED (Owner §3 walk ruling 2026-12-16 — supersedes the UNDETERMINED carried by the W-B21 annex, [S3] B1.9).
 Extraction: not started (tracker state of record; cleanroom
 parts below are banked programme artefacts).
 
