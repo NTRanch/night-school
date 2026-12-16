@@ -3,8 +3,8 @@ Canonical paths: /mnt/bulk2/originals/lust-lady-friends (extracted tree, runnabl
 
 # lust-lady-friends
 
-§3: UNDETERMINED (W-B21 annex, [S3] B8.4 — determined on this
-surviving holding). Extraction: not started.
+§3: CLEARED (Owner §3 walk ruling 2026-12-16 — supersedes the UNDETERMINED carried by the W-B21 annex, [S3] B8.4).
+Extraction: not started.
 
 Merge of record (W-A4): rows `Lust lady friends` and
 `lust-lady-friends` fold into one row. Both holdings are
