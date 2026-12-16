@@ -4,9 +4,10 @@ Home: /mnt/bulk2/re-homes/project-exhibitionist
 
 # Project_Exhibitionist
 
-§3: — (no determination of record in the tracker inputs;
-the held-seats banking lane records §3 CLEARED for
-Project Exhibitionist v1.5.0 — carried there, not made here).
+§3: CLEARED (Owner §3 batch ruling 2026-12-12 for
+Project Exhibitionist v1.5.0; ratified by the Owner
+2026-12-16 and propagated by lane
+s3-fix-project-exhibitionist-20261216).
 Extraction: not started (tracker state of record).
 
 ## Consolidation (2026-12-15, re-per-game-consolidation pilot)
