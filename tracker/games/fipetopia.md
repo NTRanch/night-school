@@ -3,7 +3,7 @@ Canonical paths: /mnt/bulk2/originals/Fipetopia (Fipetopia_Alpha_Console_0.21v.z
 
 # Fipetopia
 
-§3: — · Extraction: not started.
+§3: CLEARED (Owner §3 walk ruling 2026-12-16) · Extraction: not started.
 
 Merge of record (W-A3): rows `Fipetopia` and `fipetopia` fold
 into one row. The two holdings are DIFFERENT VERSIONS and both
