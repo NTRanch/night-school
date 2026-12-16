@@ -4,7 +4,7 @@ Home: /mnt/bulk2/re-homes/adopt-pixels
 
 # Adopt_Pixels
 
-§3: — (no determination of record).
+§3: CLEARED (Owner §3 walk ruling 2026-12-16).
 Extraction: not started.
 
 ## Consolidation (2026-12-15, re-per-game-consolidation pilot)
