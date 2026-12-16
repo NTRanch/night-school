@@ -4,9 +4,9 @@ Home: /mnt/bulk2/re-homes/a-deck-of-hex
 
 # A_Deck_Of_Hex
 
-§3: UNDETERMINED (W-B21 annex, [S3] B1.1 — the determination
-names the `A_Deck_Of_Hex` holding; lands on this survivor per
-W-A5). Extraction: not started.
+§3: CLEARED (Owner §3 walk ruling 2026-12-16 — supersedes the
+UNDETERMINED carried by the W-B21 annex, [S3] B1.1). Extraction:
+not started.
 
 Merge of record (W-A5): rows `A_Deck_Of_Hex` and `A_Deck_of_Hex`
 fold into one row. Both holdings are retained:
