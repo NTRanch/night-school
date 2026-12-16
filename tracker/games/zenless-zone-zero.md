@@ -3,9 +3,10 @@ Canonical paths: /mnt/bulk2/hoyo/zzz-prefix/drive_c/Program Files/HoYoPlay/games
 
 # ZenlessZoneZero Game (Zenless Zone Zero)
 
-§3: — (no determination of record exists; W-C3. The RE-pass
-record's "mainstream SFW title, no gate applies" is a lane note,
-not an Owner determination, and is not converted to CLEARED.)
+§3: CLEARED (Owner §3 walk ruling 2026-12-16 — the determination
+of record; W-C3. The RE-pass record's "mainstream SFW title,
+no gate applies" was a lane note, not an Owner determination;
+the Owner's walk ruling now supplies the determination.)
 Extraction: complete (W-C3).
 
 ## Sources (only sealed records this page is built from)
