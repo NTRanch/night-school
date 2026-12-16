@@ -1,5 +1,6 @@
 Bloch: `bloch:re-a-deck-of-hex`
 Canonical paths: /mnt/bulk2/originals/A_Deck_Of_Hex (ADeckOfHex-v1.24.zip); /mnt/bulk2/originals/A_Deck_of_Hex (empty directory) — BOTH holdings retained (W-A5)
+Home: /mnt/bulk2/re-homes/a-deck-of-hex
 
 # A_Deck_Of_Hex
 

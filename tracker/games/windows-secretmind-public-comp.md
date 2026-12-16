@@ -1,5 +1,6 @@
 Bloch: `bloch:re-windows-secretmind-public-comp`
 Canonical paths: /mnt/bulk2/dot/re-pass-20261213/extraction-20261214/026 (Dot sweep extraction tree; W-D3); folded holding: /mnt/bulk2/originals/secretmind (byte-identical, W-D5 verified)
+Home: /mnt/bulk2/re-homes/windows-secretmind-public-comp
 Folded holding (W-D5, identity verified): `secretmind` — byte-identical to this title (cleanroom record secretmind/RECORD.md #361: 4,222/4,222 files hash-identical to holding #293).
 
 # Windows-SecretMind-PUBLIC COMP
