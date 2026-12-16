@@ -4,7 +4,7 @@ Home: /mnt/bulk2/re-homes/sinisistar-2
 
 # SiNiSistar-2
 
-§3: UNDETERMINED (W-B21 annex [S3] B6.14).
+§3: CLEARED (Owner §3 walk ruling 2026-12-16 — supersedes the UNDETERMINED carried by the W-B21 annex, [S3] B6.14).
 Extraction: not started (tracker state of record; the parts
 below are banked programme artefacts).
 
