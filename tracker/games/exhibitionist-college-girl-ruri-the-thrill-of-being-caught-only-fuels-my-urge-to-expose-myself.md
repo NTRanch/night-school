@@ -4,7 +4,7 @@ Home: /mnt/bulk2/re-homes/exhibitionist-college-girl-ruri
 
 # Exhibitionist College Girl Ruri -The Thrill of Being Caught Only Fuels My Urge to Expose Myself-
 
-§3: — (no determination of record).
+§3: CLEARED (Owner §3 walk ruling 2026-12-16).
 Extraction: not started (tracker state of record; the
 preserved tree below is a banked cleanroom artefact).
 
