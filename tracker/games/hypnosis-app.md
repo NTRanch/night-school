@@ -1,6 +1,7 @@
 Bloch: `bloch:re-hypnosis-app`
 Canonical paths: /mnt/bulk2/originals/Hypnosis_App
 Consolidated §3 note (W-B2): §3 = CLEARED per the Owner joint ruling of 2026-12-12; the HELD text below is the RE-pass 015 park (dispatch posture), preserved as written.
+Reaffirmed 2026-12-17: the Owner resolved the RE-pass C1 conflict ("it's cleared", 2026-12-17 15:55 PT) — row 015 §3 CLEARED is the state of record. The extraction carve-out for Hypnosis App 1 + Uncensored is NOT lifted; extraction remains held.
 
 # Hypnosis_App
 
