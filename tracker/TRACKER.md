@@ -36,7 +36,11 @@ Notes of record:
   (originals-cleanroom-programme-20261204/p5-a/RECORD.md and
   p5-a-0.1-pc/RECORD.md) carry FAIL-CLOSED §3 screens; the annex
   governs per the worklist, and the conflict is named here, not
-  smoothed over.
+  smoothed over. **RESOLVED 2026-12-19:** Owner ruling 2026-12-19
+  07:21 PT — P5_A / P5-A-0.1-pc §3 CLEARED, the tracker stands
+  (W-B21 annex; stated age 21+, `script.rpy` lines 268-269).
+  Rule-13 corrections filed in both cleanroom records the same
+  day; their FAIL-CLOSED screens stand struck, not erased.
 
 | Title | Slug | §3 | Extraction | Capability present | Gap to proof | Build proof | E-21 | Bloch | Decision | Canonical paths |
 |---|---|---|---|---|---|---|---|---|---|---|
