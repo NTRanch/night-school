@@ -10,4 +10,4 @@ file here declaring the packages it touches, the bump each deserves, and a
 user-facing message that becomes the CHANGELOG entry. How the ledger is
 consumed at release time — the real `@changesets/cli` flow in JS/TS repos,
 the fleet's own release discipline in Rust repos — is specified by the
-estate's `local-changesets` skill.
+estate's `dev-typescript-changesets-declare-changes` skill (SK-0221).
